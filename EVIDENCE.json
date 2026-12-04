@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-027",
+ "product": "Agent Lease Review",
+ "status": "DELIVERABLE",
+ "evidence_class": "LIBRARY",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-027, 1 record(s), verdicts ['ACTIVE'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "c08ea0c9abc78b14c55781a02378bc38138e00ce55911f95fcf52b7cd97861f1",
+   "bytes": 9627
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "ff83703ff0839d22700bb361f5fa54383c7fe7a3307755bcfb151291ea6afc2e",
+   "bytes": 728
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "f5613619c1f2b3c81b97e9947aa4f223e7106dc0ea12d86ab2c3d63eee526b35",
+   "bytes": 1935
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "efe7aa131a80ef57e7790625027d47ba0ba9a248e9298001bb4409fbba0f522b",
+   "bytes": 547
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "26082f4857f3b48564ae3fb9b93f134e897f0ebde1975092d139e38c600f17bc",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "e3dcc705052df10bbe3d07b43b1fed5185b4b9d50a801bee90133da91855224d",
+   "bytes": 961
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "29bc5984033a8d3b652f2ffb6f592a5f0cbe19934230e5fae40275bd9d559c41",
+   "bytes": 5917
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "2a7b5f5c85ead62f7cb57df8714f43af0f8b5ad8c79a964392fe5f5ee3e9a51a",
+   "bytes": 10545
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}

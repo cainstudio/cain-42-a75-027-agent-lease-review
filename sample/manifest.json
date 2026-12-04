@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 9627,
+      "sha256": "c08ea0c9abc78b14c55781a02378bc38138e00ce55911f95fcf52b7cd97861f1"
+    },
+    "report.md": {
+      "bytes": 1935,
+      "sha256": "f5613619c1f2b3c81b97e9947aa4f223e7106dc0ea12d86ab2c3d63eee526b35"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "agent_lease",
+  "engine_module": "cain_a75_engines/agentlease/engine.py",
+  "name": "Agent Lease Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-027",
+  "status": "DELIVERABLE"
+}
